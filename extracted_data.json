@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-04T22:32:43.531025",
+  "items": {
+    "decisions": [
+      {
+        "id": "dec-001",
+        "title": "PostgreSQL → MongoDB Migration",
+        "summary": "Decision to migrate the primary database system from PostgreSQL to MongoDB due to performance bottlenecks with semi-structured workflow data and scaling issues. The migration aims to enhance schema flexibility, nested data handling, and horizontal scaling capabilities.",
+        "tags": [
+          "db",
+          "architecture"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": ".kiro/steering/decisions.md",
+          "anchor": "## Decision: PostgreSQL → MongoDB Migration",
+          "line_range": [
+            117,
+            256
+          ]
+        },
+        "observed_at": "February 15, 2026"
+      },
+      {
+        "id": "dec-002",
+        "title": "Localization Decision: Multi-Language Support Strategy",
+        "summary": "Decision to officially translate and support SyncTask in English, Hebrew, and Spanish. English is the primary language, with Hebrew and Spanish as secondary languages. French was excluded due to budget constraints, market analysis, and engineering resource allocation.",
+        "tags": [
+          "localization",
+          "ui"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": ".kiro/steering/timeline.md",
+          "anchor": "## Localization Decision: Multi-Language Support Strategy",
+          "line_range": [
+            11,
+            225
+          ]
+        },
+        "observed_at": "February 18, 2026"
+      }
+    ],
+    "rules": [
+      {
+        "id": "rule-rtl-001",
+        "rule": "All Hebrew interface screens must support full RTL layout, EXCEPT for the API logs dashboard and code view screens which remain LTR.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### RTL Implementation Requirements",
+          "line_range": [
+            52,
+            53
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-padding-001",
+        "rule": "Consistent padding ensures visual harmony and usability across the platform.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Core Padding Rules",
+          "line_range": [
+            103,
+            104
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-typography-001",
+        "rule": "Heading hierarchy and line length rules for optimal reading experience.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Heading Hierarchy",
+          "line_range": [
+            131,
+            137
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-color-001",
+        "rule": "Primary color usage and accessibility contrast guidelines.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Primary Color: Deep Navy (#0A192F)",
+          "line_range": [
+            161,
+            167
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-status-color-001",
+        "rule": "Status color system for success, warning, error, info, and neutral states.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Status Color System",
+          "line_range": [
+            178,
+            183
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-button-001",
+        "rule": "Specifications for primary and secondary button styles.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Button Specifications",
+          "line_range": [
+            202,
+            217
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-form-001",
+        "rule": "Form field specifications, including border, focus state, and error state.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Form Fields (16px padding)",
+          "line_range": [
+            228,
+            234
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-cards-001",
+        "rule": "Card and container specifications, including border, border-radius, and box-shadow.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Cards & Containers",
+          "line_range": [
+            245,
+            252
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-breakpoints-001",
+        "rule": "Breakpoints for responsive design, including mobile, tablet, desktop, and large desktop.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Breakpoints (Mobile-First)",
+          "line_range": [
+            281,
+            285
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-touch-targets-001",
+        "rule": "Touch target size and spacing requirements for mobile interactivity.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Touch Targets",
+          "line_range": [
+            296,
+            299
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-grid-001",
+        "rule": "Grid system specifications for desktop, tablet, and mobile layouts.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Grid System",
+          "line_range": [
+            310,
+            314
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-animation-001",
+        "rule": "Animation and motion guidelines, including duration, easing, and reduced motion considerations.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Animation & Motion",
+          "line_range": [
+            325,
+            333
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-accessibility-001",
+        "rule": "WCAG 2.1 Level AA compliance requirements, including color contrast, alt text, form labels, keyboard navigation, and focus indicators.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### WCAG 2.1 Level AA Compliance",
+          "line_range": [
+            344,
+            353
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-keyboard-001",
+        "rule": "Keyboard navigation guidelines, including tab order, skip links, and no keyboard traps.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Keyboard Navigation",
+          "line_range": [
+            364,
+            370
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      },
+      {
+        "id": "rule-consistency-001",
+        "rule": "Consistency and quality standards, including Figma validation, code reviews, automated accessibility testing, and visual regression testing.",
+        "scope": "ui",
+        "notes": null,
+        "source": {
+          "tool": "cursor",
+          "file": ".cursor/rules/ui_guidelines.md",
+          "anchor": "### Consistency & Quality Standards",
+          "line_range": [
+            381,
+            389
+          ]
+        },
+        "observed_at": "February 5, 2026"
+      }
+    ],
+    "warnings": [
+      {
+        "id": "warn-001",
+        "area": "auth",
+        "message": "Do not modify the JWT authentication hook in `src/hooks/auth.ts` without explicit review from the security lead, as it contains custom token validation logic.",
+        "severity": "high",
+        "source": {
+          "tool": "kiro",
+          "file": ".kiro/steering/decisions.md",
+          "anchor": "## CRITICAL SECURITY WARNING",
+          "line_range": [
+            399,
+            437
+          ]
+        },
+        "observed_at": "February 15, 2026"
+      }
+    ]
+  }
+}
